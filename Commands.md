@@ -26,16 +26,6 @@
 <td align='left' nowrap=nowrap>caveblock.island.ban</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap><b>/cave biomes</b></td>
-<td align='left' nowrap=nowrap>Main biome addon command that opens biome change GUI</td>
-<td align='left' nowrap=nowrap></td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap><b>/cave challenges [Level]</b></td>
-<td align='left' nowrap=nowrap>Open the challenges menu</td>
-<td align='left' nowrap=nowrap>caveblock.challenges<br>caveblock.admin.challenges</td>
-</tr>
-<tr>
 <td align='left' nowrap=nowrap><b>/cave create</b></td>
 <td align='left' nowrap=nowrap>create an island</td>
 <td align='left' nowrap=nowrap>caveblock.island.create</td>
