@@ -49,11 +49,11 @@
 <tr>
 <td align='left' nowrap=nowrap>Level Addon</td>
 <td align='left' nowrap=nowrap>Level_caveblock-island-level-top-value-x</td>
-<td align='left' nowrap=nowrap>Returns X places (from 1-10) cave level.</td>
+<td align='left'>Returns X places (from 1-10) cave level.<br>X should be replaced from 1 till 10.</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>Level Addon</td>
 <td align='left' nowrap=nowrap>Level_caveblock-island-level-top-name-x</td>
-<td align='left' nowrap=nowrap>Returns X places (from 1-10) player name.</td>
+<td align='left'>Returns X places (from 1-10) player name.<br>X should be replaced from 1 till 10./td>
 </tr>
 </table>
