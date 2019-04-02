@@ -1,4 +1,4 @@
-<h3><b>CaveBlock</b> PlaceHolders</h3><br>
+<h3><b>BentoBox</b> PlaceHolders</h3><br>
 <table align='center'>
 <tr>
 <td align='left'><b>Placeholder</b></td>
@@ -31,5 +31,29 @@
 <tr>
 <td align='left' nowrap=nowrap>bentobox_caveblock-island-name</td>
 <td align='left' nowrap=nowrap>Returns cave name.</td>
+</tr>
+</table>
+
+<h3><b>Addon</b> PlaceHolders</h3><br>
+<table align='center'>
+<tr>
+<td align='left'><b>Addon</b></td>
+<td align='left'><b>Placeholder</b></td>
+<td align='left'><b>Description</b></td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>Level Addon</td>
+<td align='left' nowrap=nowrap>Level_caveblock-island-level</td>
+<td align='left' nowrap=nowrap>Returns level of players cave.</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>Level Addon</td>
+<td align='left' nowrap=nowrap>Level_caveblock-island-level-top-value-x</td>
+<td align='left' nowrap=nowrap>Returns X places (from 1-10) cave level.</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>Level Addon</td>
+<td align='left' nowrap=nowrap>Level_caveblock-island-level-top-name-x</td>
+<td align='left' nowrap=nowrap>Returns X places (from 1-10) player name.</td>
 </tr>
 </table>
