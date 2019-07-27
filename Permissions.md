@@ -220,4 +220,19 @@
 <td align='left' nowrap=nowrap>true</td>
 <td align='left' nowrap=nowrap>Allow use of settings on cave</td>
 </tr>
+<tr>
+<td align='left' nowrap=nowrap>caveblock.team.maxsize.[NUMBER]</td>
+<td align='left' nowrap=nowrap>false</td>
+<td align='left' nowrap=nowrap>Let a player to get larger team size than default value.</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>caveblock.island.maxhomes.[NUMBER]</td>
+<td align='left' nowrap=nowrap>false</td>
+<td align='left' nowrap=nowrap>Let a player to get more homes than default value.</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>caveblock.island.range.[NUMBER]</td>
+<td align='left' nowrap=nowrap>false</td>
+<td align='left' nowrap=nowrap>Let a player to get larger protection range than default value.</td>
+</tr>
 </table>
